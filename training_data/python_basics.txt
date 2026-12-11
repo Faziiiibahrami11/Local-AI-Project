@@ -1,0 +1,101 @@
+
+PYTHON PROGRAMMING BASICS
+=========================
+
+1. Variables
+Variables are used to store data.
+
+Example:
+name = "Ali"
+age = 20
+
+2. Data Types
+Python has different data types:
+- int: Integer numbers
+- float: Decimal numbers
+- str: Text
+- bool: True or False
+
+Example:
+age = 22
+price = 15.5
+name = "Sara"
+is_student = True
+
+3. Conditional Statements
+Conditions allow a program to make decisions.
+
+Example:
+age = 18
+
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+
+4. Loops
+Loops repeat a block of code.
+
+For loop example:
+for i in range(5):
+    print(i)
+
+While loop example:
+x = 0
+while x < 3:
+    print(x)
+    x += 1
+
+5. Functions
+Functions are reusable blocks of code.
+
+Example:
+def add(a, b):
+    return a + b
+
+result = add(5, 3)
+print(result)
+
+6. Lists
+Lists store multiple values.
+
+Example:
+numbers = [1, 2, 3, 4]
+print(numbers[0])
+
+7. Classes and Objects
+Classes are used to create objects.
+
+Example:
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+student = Student("Sara")
+print(student.name)
+
+8. Error Handling
+Try and except are used to handle errors.
+
+Example:
+try:
+    number = int("hello")
+except ValueError:
+    print("Invalid number")
+
+9. Comments
+Comments explain code and are ignored by Python.
+
+Example:
+# This is a comment
+print("Hello World")
+
+10. Important Programming Concepts
+- Variable: Stores information.
+- Function: Performs a specific task.
+- Loop: Repeats instructions.
+- Condition: Makes decisions.
+- Class: Defines a blueprint for objects.
+- Object: An instance of a class.
+- List: Stores multiple values.
+- Debugging: Finding and fixing errors.
