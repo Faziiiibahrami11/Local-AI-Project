@@ -1,14 +1,14 @@
 # Local AI & Machine Learning Assistant 🤖
 
-A Python-based local AI assistant powered by **Ollama** and **Qwen2.5**. This project explores local Large Language Models (LLMs), Python programming assistance, dataset preparation, and machine learning workflows.
+A Python-based local AI assistant powered by **Ollama**, **OpenClaw**, and **Qwen2.5**. This project explores local Large Language Models (LLMs), Python programming assistance, dataset preparation, and machine learning workflows.
 
 ## 📌 Project Overview
 
 Local AI Assistant is an interactive application designed to run AI models locally on a personal computer.
 
-The project uses Ollama to run Qwen2.5 models and Python to build the assistant's functionality.
+The project uses Ollama to run Qwen2.5 models and Python to build the assistant's functionality. OpenClaw is also configured as an additional AI agent interface connected to the local Ollama model.
 
-It also includes a preliminary programming dataset that will be used in future model fine-tuning experiments.
+It also includes a preliminary programming dataset for future model fine-tuning experiments.
 
 ## 🧠 AI Models
 
@@ -23,10 +23,10 @@ The following models are available in the local Ollama environment:
 
 - Python
 - Ollama
+- OpenClaw
 - Qwen2.5
 - PyTorch
 - Hugging Face Transformers
-- Hugging Face Datasets
 - PEFT
 - Git and GitHub
 
@@ -40,6 +40,18 @@ The following models are available in the local Ollama environment:
 - Dataset analysis
 - CSV data analysis
 - Programming dataset preparation
+- OpenClaw agent interface connected to Ollama
+
+## 🔗 OpenClaw Integration
+
+OpenClaw was configured as an AI agent interface and connected to the local Ollama service.
+
+- **AI Runtime:** OpenClaw
+- **Model Provider:** Ollama
+- **Default Model:** Qwen2.5 1.5B
+- **Connection:** Local Ollama endpoint
+
+This setup allows interaction with the local Qwen model through the OpenClaw dashboard.
 
 ## 📂 Project Structure
 
@@ -65,8 +77,6 @@ Local_AI_Project/
 
 ### 1. Install Ollama
 
-Download Ollama:
-
 https://ollama.com/
 
 ### 2. Download Qwen2.5
@@ -81,7 +91,7 @@ ollama pull qwen2.5:1.5b
 pip install -r requirements.txt
 ```
 
-### 4. Run the Application
+### 4. Run the Python Application
 
 ```bash
 python local_ai.py
@@ -102,11 +112,12 @@ The `python_qa.jsonl` file contains instruction-based examples prepared for futu
 
 ## 🚧 Development Status
 
-**Current status: In Development**
+**Current Status: In Development**
 
 Completed:
 - Local Ollama setup
 - Qwen2.5 model integration
+- OpenClaw configuration and connection
 - Python project structure
 - Initial programming datasets
 - Dataset format validation
