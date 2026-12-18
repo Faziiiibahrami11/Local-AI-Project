@@ -1,57 +1,75 @@
-# Local AI Assistant 🤖
+# Local AI & Machine Learning Assistant 🤖
 
-A simple local AI assistant developed using Python and Ollama, powered by the Qwen2.5 1.5B language model.
+A Python-based local AI assistant powered by **Ollama** and **Qwen2.5**. This project explores local Large Language Models (LLMs), Python programming assistance, dataset preparation, and machine learning workflows.
 
 ## 📌 Project Overview
 
-This project is an interactive AI assistant that runs locally on a computer. It uses the Ollama platform to communicate with the Qwen2.5 model and generate responses to user questions.
+Local AI Assistant is an interactive application designed to run AI models locally on a personal computer.
 
-The main goal of this project is to build and run a lightweight local AI assistant using Python.
+The project uses Ollama to run Qwen2.5 models and Python to build the assistant's functionality.
 
-## 🧠 AI Model
+It also includes a preliminary programming dataset that will be used in future model fine-tuning experiments.
 
-- **Model:** Qwen2.5
-- **Parameters:** 1.5 Billion (1.5B)
-- **Quantization:** Q4_K_M
-- **Context Length:** 512 tokens (configured in the Python application)
+## 🧠 AI Models
 
-## 🛠 Technologies Used
+The following models are available in the local Ollama environment:
+
+| Model | Parameters | Quantization |
+|---|---:|---|
+| Qwen2.5 1.5B | 1.5 Billion | Q4_K_M |
+| Qwen2.5 0.5B | 494 Million | Q4_K_M |
+
+## 🛠 Technologies
 
 - Python
 - Ollama
-- Qwen2.5 1.5B
+- Qwen2.5
+- PyTorch
+- Hugging Face Transformers
+- Hugging Face Datasets
+- PEFT
+- Git and GitHub
 
-## ✨ Features
+## ✨ Project Features
 
-- Runs AI locally without using a cloud-based AI API
-- Answers user questions
-- Supports English and Persian input
-- Interactive command-line interface
-- Configurable context length and generation settings
-- Safety Filter for detecting predefined abusive and unauthorized requests
-- Prompt-based safety rules for respectful and responsible AI responses
+- Local AI model execution
+- Interactive Python-based assistant
+- English and Persian input support
+- Programming-related question answering
+- Conversation memory functionality
+- Dataset analysis
+- CSV data analysis
+- Programming dataset preparation
+
 ## 📂 Project Structure
 
 ```text
 Local_AI_Project/
 │
+├── agent.py
 ├── local_ai.py
+├── memory.py
+├── dataset_analyzer.py
+├── test_training_data.py
+├── students.csv
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+│
+└── training_data/
+    ├── python_basics.txt
+    ├── machine_learning.txt
+    └── python_qa.jsonl
 ```
 
-## ⚙️ Installation and Setup
+## ⚙️ Installation
 
 ### 1. Install Ollama
 
-Download and install Ollama from:
+Download Ollama:
 
 https://ollama.com/
 
-### 2. Download the AI Model
-
-Run the following command:
+### 2. Download Qwen2.5
 
 ```bash
 ollama pull qwen2.5:1.5b
@@ -69,10 +87,41 @@ pip install -r requirements.txt
 python local_ai.py
 ```
 
-## 🧪 Testing
+## 📚 Dataset Preparation
 
-The application was tested with English and Persian questions to evaluate its response generation and local execution.
+The project includes educational programming data covering:
+
+- Python fundamentals
+- Variables and data types
+- Functions and loops
+- Machine Learning fundamentals
+- Programming questions and answers
+- Basic code error detection
+
+The `python_qa.jsonl` file contains instruction-based examples prepared for future supervised fine-tuning experiments.
+
+## 🚧 Development Status
+
+**Current status: In Development**
+
+Completed:
+- Local Ollama setup
+- Qwen2.5 model integration
+- Python project structure
+- Initial programming datasets
+- Dataset format validation
+- GitHub repository setup
+
+Planned:
+- LoRA fine-tuning
+- Model evaluation
+- Fine-tuned model integration with Ollama
+- Further dataset expansion
+
+**Note:** The current Qwen2.5 models have not yet undergone fine-tuning using this project's dataset.
 
 ## 👩‍💻 Author
 
-Developed as part of an AI and Python internship project.
+Developed as part of an AI and Machine Learning internship project.
+
+**GitHub:** [Faziiiibahrami11](https://github.com/Faziiiibahrami11)
