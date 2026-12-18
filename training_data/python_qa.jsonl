@@ -1,0 +1,8 @@
+{"instruction":"What is a Python variable?","input":"","output":"A variable is a named storage location for a value. Example: age = 22"}
+{"instruction":"Find the error in this code and correct it.","input":"numbers = [1,2,3,4,5]\nfor i in range(6):\n    print(numbers[i])","output":"The code raises IndexError because the list has 5 elements and valid indexes are 0 to 4. range(6) generates indexes 0 to 5. Correct code: for i in range(len(numbers)): print(numbers[i])"}
+{"instruction":"What is a Python function?","input":"","output":"A function is a reusable block of code defined with def. Example: def add(a,b): return a+b"}
+{"instruction":"What is a Python list?","input":"","output":"A list is an ordered, changeable collection of items. Example: numbers = [1, 2, 3]."}
+{"instruction":"Find and fix the error in this code.","input":"print('Hello'","output":"The closing parenthesis is missing. Correct code: print('Hello')"}
+{"instruction":"What does the len() function do?","input":"name = 'Python'","output":"The len() function returns the number of items. In this example, len(name) returns 6."}
+{"instruction":"Write a Python program to add two numbers.","input":"","output":"a = 5\nb = 3\nresult = a + b\nprint(result)"}
+{"instruction":"What is a Python loop?","input":"","output":"A loop repeats a block of code. Python has for loops and while loops."}
